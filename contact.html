@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #ecf0f1;
+}
+
+.section:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* Card */
+.section {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Photo */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit:cover;
+    border: 4px solid #3498db;
+}
+
+/* Text content */
+.details h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    border-left: 6px solid #3498db;
+    padding-left: 12px;
+}
+a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.details ul {
+    list-style: none;
+    padding-left: 0;
+}
+.section {
+  animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #555;
+  font-size: 13px;
+}
+
+.details li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+    <div class="section">
+        <!-- PHOTO -->
+        <img src="photo.jpeg" alt="Shyam Prakash" class="profile-pic">
+
+        <!-- CONTACT DETAILS -->
+        <div class="details">
+            <h2>Contact</h2>
+            <ul>
+                <li><b>Mobile:</b> +91 9042351195</li>
+                <li><b>Email:</b> shyam.prakash2024@vitstudent.ac.in</li>
+                <li><b>Address:</b> 13, Kural Nagar, Thanjavur, Tamil Nadu</li>
+                <li>
+  <b>LinkedIn:</b>
+  <a href="https://www.linkedin.com/in/shyam-prakash-suresh-03879331b/"
+     target="_blank">
+     linkedin.com/in/shyam-prakash-suresh
+  </a>
+</li>
+<li><b>GitHub:</b><a href="https://github.com/Shyampr007" target="_blank">shyampr007</a>
+
+            </ul>
+        </div>
+    </div>
+</body>
+<footer class="footer">
+  © 2026 Shyam Prakash | Web Programming Assignment
+</footer>
+
+</html>

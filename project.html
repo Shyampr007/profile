@@ -1,0 +1,100 @@
+<html>
+    <head>
+        <style>
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #d4dde0;
+}
+.section:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+h2 {
+    color: #2c3e50;
+    border-left: 6px solid #3498db;
+    padding-left: 12px;
+}
+
+ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+.skill{
+    background:#cee7fa;
+    padding: 6px 12px;
+    border-radius:15px;
+    margin:5px;
+    display:inline-block;
+}
+@media (max-width: 768px) {
+  .section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-pic {
+    margin-bottom: 20px;
+  }
+}
+.section {
+  animation: fadeIn 0.4s ease-in;
+}
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #555;
+  font-size: 13px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+</style>
+
+    </head>
+    <body style="padding:20px">
+        <div class="section">
+      <h2>PROJECTS</h2>
+      <ul type="circle">
+        <h3 class="skill">Line Following Robot</h3>
+            <ul type="disc">
+            <li>Designed and implemented an autonomous robot that follows a black line path using IR sensors</li>
+<li>Achieved accurate motion control through real-time motor driver logic</li>
+<li><strong>Technologies:</strong> Arduino UNO, IR Sensors, Motor Driver, DC Motors, Arduino IDE</li><br>
+</ul>
+<h3 class="skill"> Fire Detection and Automatic Extinguisher System</h3>
+<ul type="disc">
+    <li> Developed a camera-based fire detection system using a trained object detection model</li>
+    <li>Computed the fire’s center point and activated a water jet to extinguish flames at the source</li>
+    <li><strong>Technologies:</strong> Object Detection, Computer Vision, Embedded Systems</li>
+    </ul>
+</ul>
+</div>
+    </body>
+    <footer class="footer">
+  © 2026 Shyam Prakash | Web Programming Assignment
+</footer>
+
+</html>

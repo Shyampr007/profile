@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f7;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* MENU LINKS */
+.menu a {
+    display: block;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    background-color: white;
+    color: #2c3e50;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #3498db;
+    color: white;
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* ACTIVE LINK */
+.menu a.active {
+    background-color: #3498db;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Topics</h2>
+
+<div class="menu">
+    <a href="introduction.html" target="right" onclick="setActive(this)">Introduction</a>
+    <a href="objective.html" target="right" onclick="setActive(this)">Objectives</a>
+    <a href="education.html" target="right" onclick="setActive(this)">Education</a>
+    <a href="technical.html" target="right" onclick="setActive(this)">Technical Skills</a>
+    <a href="softskill.html" target="right" onclick="setActive(this)">Soft Skills</a>
+    <a href="project.html" target="right" onclick="setActive(this)">Projects</a>
+    <a href="strength.html" target="right" onclick="setActive(this)">Strengths</a>
+    <a href="contact.html" target="right" onclick="setActive(this)">Contact</a>
+</div>
+
+<script>
+function setActive(el) {
+    const links = document.querySelectorAll(".menu a");
+    links.forEach(link => link.classList.remove("active"));
+    el.classList.add("active");
+}
+</script>
+<body onload="document.querySelectorAll('a')[0].classList.add('active')">
+
+</body>
+</html>
